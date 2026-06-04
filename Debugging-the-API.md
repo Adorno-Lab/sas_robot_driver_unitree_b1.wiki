@@ -6,6 +6,10 @@
 
 ```shell
 tail -f /home/unitree/Unitree/autostart/sportMode/log 
+```
+
+
+```shell
 [UDP Connected] client! Client IP:192.168.8.100 port:8090
 [UDP Disconnected] client! socketfd:4 Old Client IP:192.168.8.100 port:8090
 [UDP Connected] client! Client IP:192.168.8.100 port:8090
