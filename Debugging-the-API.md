@@ -22,3 +22,11 @@ tail -f /home/unitree/Unitree/autostart/sportMode/log
 [ROBOT STATE] To STAND_UP
 [ROBOT STATE] To STAND_DOWN then to PASSIVE
 ```
+
+# Versions for both robots (the same)
+
+```shell
+
+software_version.txt	1.3.8
+sportMode/version.txt	1.38.0
+```
